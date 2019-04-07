@@ -9,6 +9,6 @@ p...: prefix to apply change to previous card
 
 
 ### In The Browser:
-- reschedule dialog: (pos int) new interval (and due date)
-- reposition: (pos int) due date from today
+- reschedule dialog: (positive integer) new interval and due date (from today)
+- reposition: (positive integer) due date only (from today)
 
