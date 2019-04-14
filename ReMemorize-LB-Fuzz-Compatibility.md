@@ -1,0 +1,1 @@
+This addon is compatible with other addons such as load balancer, free weekend, defuzz, nofuzz whatsoever. When rescheduling cards (reviewer or browser), next interval will trigger LB, FW, defuzz, nofuzz, if the fuzz_days setting was enabled in config options.
